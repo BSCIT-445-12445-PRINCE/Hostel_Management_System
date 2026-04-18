@@ -1,11 +1,3 @@
-
-
-****************************Login Details****************************
-
-****************************Login Details for admin**************************** 
-Usenrame: admin
-Password: Test@1234
-****************************Login Details for user****************************
-Username: test@gmail.com
-Password: Test@123
-Or Register a new user
+Project Submission By 445-12445
+reg no : 202344500280
+student of bscit final year 
